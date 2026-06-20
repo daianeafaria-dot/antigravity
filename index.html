@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Antigravity - Uma experiência web interativa sem gravidade.">
+    <title>Antigravity - Zero Gravity Experience</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Glows -->
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    
+    <!-- Canvas for floating particles -->
+    <canvas id="particle-canvas"></canvas>
+
+    <div class="container">
+        <!-- Header / Nav -->
+        <header>
+            <div class="logo">
+                <span class="icon">🌌</span>
+                <span class="logo-text">ANTIGRAVITY</span>
+            </div>
+            <a href="https://github.com/daianeafaria-dot/antigravity" target="_blank" class="github-link">
+                Ver no GitHub
+            </a>
+        </header>
+
+        <!-- Hero Section -->
+        <main class="hero">
+            <h1 class="hero-title" id="main-title">ANTIGRAVITY</h1>
+            <p class="hero-subtitle">Experimente a leveza da web sem as amarras da gravidade. Explore elementos interativos que flutuam ao sabor das suas ações.</p>
+            
+            <div class="cta-group">
+                <button class="btn btn-primary" id="gravity-toggle">DESATIVAR GRAVIDADE</button>
+                <button class="btn btn-secondary" id="sparkle-btn">GERAR MATÉRIA</button>
+            </div>
+        </main>
+
+        <!-- Feature Cards -->
+        <section class="features">
+            <div class="card" id="card-1">
+                <div class="card-icon">🚀</div>
+                <h3>Leveza Extrema</h3>
+                <p>Nossos elementos utilizam física simulada sob medida para flutuar suavemente na sua tela.</p>
+            </div>
+            <div class="card" id="card-2">
+                <div class="card-icon">🔮</div>
+                <h3>Interatividade</h3>
+                <p>Passe o mouse por cima dos objetos para repeli-los e criar ondas de vento cósmico.</p>
+            </div>
+            <div class="card" id="card-3">
+                <div class="card-icon">✨</div>
+                <h3>Fluidez</h3>
+                <p>Desenvolvido com animações otimizadas a 60fps para uma navegação extremamente suave.</p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2026 Antigravity Project. Feito com 💜 para daianeafaria-dot.</p>
+        </footer>
+    </div>
+
+    <!-- Script -->
+    <script src="app.js"></script>
+</body>
+</html>
